@@ -6,14 +6,6 @@ slides: an AI system that classifies a web request/URL/input as **Normal** or on
 of 5 attack types — **SQLi, XSS, Phishing, CSRF, DDoS** — using a hybrid
 **LSTM + GRU** deep learning model built with **TensorFlow/Keras**, served through
 a **Flask** backend with an **HTML/CSS/JS** frontend.
-
-> **Note on the dataset:** Real attack traffic datasets (CSIC 2010, ISCX, Kaggle
-> malicious-URL sets, etc.) are large and need to be downloaded separately.
-> To make this a self-contained, runnable demo, `generate_dataset.py` creates a
-> synthetic but pattern-realistic dataset (SQLi/XSS payloads, phishing-style
-> domains, CSRF snippets, DDoS traffic descriptions, normal URLs). Swap in a real
-> dataset later for your final/research version — the model code doesn't change.
-
 ---
 
 ## 1. Project Structure
