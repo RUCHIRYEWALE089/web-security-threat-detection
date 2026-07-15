@@ -1,13 +1,5 @@
 # AI-Based Web Security Threat Detection and Classification System
 ### Basic Implementation (LSTM + GRU)
-
-This is a working **basic implementation** of the project described in your seminar
-slides: an AI system that classifies a web request/URL/input as **Normal** or one
-of 5 attack types — **SQLi, XSS, Phishing, CSRF, DDoS** — using a hybrid
-**LSTM + GRU** deep learning model built with **TensorFlow/Keras**, served through
-a **Flask** backend with an **HTML/CSS/JS** frontend.
----
-
 ## 1. Project Structure
 
 ```
